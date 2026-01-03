@@ -9,8 +9,8 @@ To run this project on a local machine or a physical device (like a Pixel 6a), y
 1. **Clone the Repository**: Download the project files to your local machine.
 2. **Configure API Keys**: Create a file named `local.properties` in the root directory and add your keys:
    ```properties
-   MAPS_API_KEY=AIzaSyDmXC1dzjNAHYSsFNZxT7qmn-eLVrIbaKo
-   WEATHER_API_KEY=c7a20ac4125d0dd8c322b907189ba812
+   MAPS_API_KEY="YOUR KEY HERE"
+   WEATHER_API_KEY="YOUR KEY HERE"
 3. **Build Settings**:
     - The project has been updated to Target SDK 33 (Android 13) for modern device compatibility.
     - Click "Sync Now" in Android Studio to allow Gradle to inject the keys into the Manifest.
